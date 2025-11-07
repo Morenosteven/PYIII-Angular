@@ -1,0 +1,14 @@
+<header class="navbar">
+  <nav class="menu">
+    <div class="menu-links">
+      <a routerLink="/inicio" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+      <a routerLink="/saludo" routerLinkActive="active">Saludo</a>
+      <a routerLink="/tareas" routerLinkActive="active">Tareas</a>
+      <a routerLink="/acerca" routerLinkActive="active">Acerca</a>
+    </div>
+  </nav>
+</header>
+
+<main class="content">
+  <router-outlet></router-outlet>
+</main>
